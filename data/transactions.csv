@@ -1,0 +1,230 @@
+date,description,category,amount,type
+2025-12-03,Groceries expense,Groceries,302,debit
+2025-12-03,Rent expense,Rent,18000,debit
+2025-12-04,Utilities expense,Utilities,147,debit
+2025-12-04,Transportation expense,Transportation,141,debit
+2025-12-04,Transportation expense,Transportation,184,debit
+2025-12-05,Dining Out expense,Dining Out,204,debit
+2025-12-05,Groceries expense,Groceries,287,debit
+2025-12-07,Subscriptions expense,Subscriptions,100,debit
+2025-12-07,Groceries expense,Groceries,287,debit
+2025-12-09,Shopping expense,Shopping,319,debit
+2025-12-11,Groceries expense,Groceries,329,debit
+2025-12-11,Transportation expense,Transportation,175,debit
+2025-12-12,Transportation expense,Transportation,162,debit
+2025-12-12,Subscriptions expense,Subscriptions,100,debit
+2025-12-13,Subscriptions expense,Subscriptions,100,debit
+2025-12-14,Transportation expense,Transportation,218,debit
+2025-12-14,Subscriptions expense,Subscriptions,100,debit
+2025-12-15,Shopping expense,Shopping,307,debit
+2025-12-15,Transportation expense,Transportation,173,debit
+2025-12-17,Healthcare expense,Healthcare,100,debit
+2025-12-19,Utilities expense,Utilities,152,debit
+2025-12-20,Dining Out expense,Dining Out,173,debit
+2025-12-22,Shopping expense,Shopping,408,debit
+2025-12-23,Entertainment expense,Entertainment,160,debit
+2025-12-23,Utilities expense,Utilities,123,debit
+2025-12-23,Dining Out expense,Dining Out,277,debit
+2025-12-24,Transportation expense,Transportation,186,debit
+2025-12-24,Entertainment expense,Entertainment,114,debit
+2025-12-25,Shopping expense,Shopping,480,debit
+2025-12-25,Groceries expense,Groceries,340,debit
+2025-12-25,Groceries expense,Groceries,307,debit
+2025-12-26,Groceries expense,Groceries,271,debit
+2025-12-27,Entertainment expense,Entertainment,133,debit
+2025-12-27,Entertainment expense,Entertainment,117,debit
+2025-12-29,Utilities expense,Utilities,158,debit
+2025-12-30,Healthcare expense,Healthcare,100,debit
+2025-12-30,Subscriptions expense,Subscriptions,100,debit
+2025-12-31,Groceries expense,Groceries,356,debit
+2025-12-31,Shopping expense,Shopping,622,debit
+2025-12-31,Groceries expense,Groceries,335,debit
+2026-01-01,Salary Credit - TechCorp Pvt Ltd,Income,93791,credit
+2026-01-01,Subscriptions expense,Subscriptions,106,debit
+2026-01-03,EMI_LoanRepay expense,EMI_LoanRepay,12000,debit
+2026-01-03,Entertainment expense,Entertainment,157,debit
+2026-01-03,Utilities expense,Utilities,117,debit
+2026-01-05,EMI_LoanRepay expense,EMI_LoanRepay,12000,debit
+2026-01-05,Transportation expense,Transportation,118,debit
+2026-01-06,Groceries expense,Groceries,270,debit
+2026-01-06,Transportation expense,Transportation,205,debit
+2026-01-08,Utilities expense,Utilities,153,debit
+2026-01-08,Groceries expense,Groceries,316,debit
+2026-01-10,Transportation expense,Transportation,156,debit
+2026-01-10,Groceries expense,Groceries,338,debit
+2026-01-10,Shopping expense,Shopping,411,debit
+2026-01-11,Utilities expense,Utilities,136,debit
+2026-01-12,Healthcare expense,Healthcare,100,debit
+2026-01-13,Entertainment expense,Entertainment,145,debit
+2026-01-13,Entertainment expense,Entertainment,167,debit
+2026-01-13,Dining Out expense,Dining Out,313,debit
+2026-01-14,Entertainment expense,Entertainment,100,debit
+2026-01-14,Transportation expense,Transportation,185,debit
+2026-01-17,Utilities expense,Utilities,130,debit
+2026-01-18,Groceries expense,Groceries,323,debit
+2026-01-20,Dining Out expense,Dining Out,303,debit
+2026-01-20,Subscriptions expense,Subscriptions,100,debit
+2026-01-22,Transportation expense,Transportation,173,debit
+2026-01-22,Dining Out expense,Dining Out,215,debit
+2026-01-23,Healthcare expense,Healthcare,100,debit
+2026-01-23,Shopping expense,Shopping,514,debit
+2026-01-23,Utilities expense,Utilities,148,debit
+2026-01-25,Transportation expense,Transportation,243,debit
+2026-01-25,Subscriptions expense,Subscriptions,100,debit
+2026-01-27,Entertainment expense,Entertainment,131,debit
+2026-01-27,Transportation expense,Transportation,193,debit
+2026-01-28,Entertainment expense,Entertainment,147,debit
+2026-01-29,Shopping expense,Shopping,434,debit
+2026-01-30,Utilities expense,Utilities,132,debit
+2026-01-30,Groceries expense,Groceries,345,debit
+2026-01-30,Transportation expense,Transportation,177,debit
+2026-02-01,Salary Credit - TechCorp Pvt Ltd,Income,95038,credit
+2026-02-01,Entertainment expense,Entertainment,168,debit
+2026-02-01,Transportation expense,Transportation,196,debit
+2026-02-01,Healthcare expense,Healthcare,100,debit
+2026-02-04,Shopping expense,Shopping,449,debit
+2026-02-04,Healthcare expense,Healthcare,100,debit
+2026-02-06,Utilities expense,Utilities,136,debit
+2026-02-06,Dining Out expense,Dining Out,210,debit
+2026-02-08,Dining Out expense,Dining Out,186,debit
+2026-02-09,Transportation expense,Transportation,166,debit
+2026-02-09,Subscriptions expense,Subscriptions,100,debit
+2026-02-09,Subscriptions expense,Subscriptions,100,debit
+2026-02-10,Utilities expense,Utilities,168,debit
+2026-02-10,Shopping expense,Shopping,311,debit
+2026-02-14,Shopping expense,Shopping,100,debit
+2026-02-16,Entertainment expense,Entertainment,123,debit
+2026-02-16,Transportation expense,Transportation,178,debit
+2026-02-16,Dining Out expense,Dining Out,184,debit
+2026-02-17,Subscriptions expense,Subscriptions,100,debit
+2026-02-18,Groceries expense,Groceries,317,debit
+2026-02-18,Healthcare expense,Healthcare,100,debit
+2026-02-19,Groceries expense,Groceries,337,debit
+2026-02-21,Dining Out expense,Dining Out,327,debit
+2026-02-21,Dining Out expense,Dining Out,100,debit
+2026-02-21,Shopping expense,Shopping,194,debit
+2026-02-22,Groceries expense,Groceries,331,debit
+2026-02-22,Shopping expense,Shopping,388,debit
+2026-02-23,Shopping expense,Shopping,176,debit
+2026-02-23,Healthcare expense,Healthcare,100,debit
+2026-02-24,Subscriptions expense,Subscriptions,100,debit
+2026-02-25,Utilities expense,Utilities,147,debit
+2026-02-25,Subscriptions expense,Subscriptions,100,debit
+2026-02-27,Groceries expense,Groceries,402,debit
+2026-02-27,Subscriptions expense,Subscriptions,100,debit
+2026-02-28,Entertainment expense,Entertainment,164,debit
+2026-02-28,Utilities expense,Utilities,165,debit
+2026-03-01,Salary Credit - TechCorp Pvt Ltd,Income,95450,credit
+2026-03-01,Groceries expense,Groceries,262,debit
+2026-03-02,Utilities expense,Utilities,141,debit
+2026-03-02,Shopping expense,Shopping,343,debit
+2026-03-02,Dining Out expense,Dining Out,100,debit
+2026-03-03,Healthcare expense,Healthcare,100,debit
+2026-03-03,Rent expense,Rent,18000,debit
+2026-03-03,Utilities expense,Utilities,126,debit
+2026-03-05,Subscriptions expense,Subscriptions,100,debit
+2026-03-06,Dining Out expense,Dining Out,136,debit
+2026-03-07,Groceries expense,Groceries,426,debit
+2026-03-07,Utilities expense,Utilities,135,debit
+2026-03-07,Subscriptions expense,Subscriptions,103,debit
+2026-03-08,Subscriptions expense,Subscriptions,100,debit
+2026-03-08,Transportation expense,Transportation,205,debit
+2026-03-09,Dining Out expense,Dining Out,219,debit
+2026-03-09,Entertainment expense,Entertainment,100,debit
+2026-03-10,Dining Out expense,Dining Out,130,debit
+2026-03-10,Subscriptions expense,Subscriptions,100,debit
+2026-03-10,Subscriptions expense,Subscriptions,100,debit
+2026-03-12,Entertainment expense,Entertainment,163,debit
+2026-03-12,Healthcare expense,Healthcare,131,debit
+2026-03-13,Groceries expense,Groceries,336,debit
+2026-03-13,Entertainment expense,Entertainment,100,debit
+2026-03-15,Utilities expense,Utilities,142,debit
+2026-03-16,Transportation expense,Transportation,138,debit
+2026-03-17,Transportation expense,Transportation,139,debit
+2026-03-19,Groceries expense,Groceries,351,debit
+2026-03-19,Groceries expense,Groceries,294,debit
+2026-03-20,Healthcare expense,Healthcare,100,debit
+2026-03-20,Groceries expense,Groceries,378,debit
+2026-03-20,Subscriptions expense,Subscriptions,100,debit
+2026-03-21,Dining Out expense,Dining Out,259,debit
+2026-03-21,Dining Out expense,Dining Out,323,debit
+2026-03-22,Healthcare expense,Healthcare,150,debit
+2026-03-22,Subscriptions expense,Subscriptions,100,debit
+2026-03-22,Dining Out expense,Dining Out,242,debit
+2026-03-23,Utilities expense,Utilities,117,debit
+2026-03-25,Subscriptions expense,Subscriptions,100,debit
+2026-03-26,Shopping expense,Shopping,393,debit
+2026-03-28,Transportation expense,Transportation,215,debit
+2026-03-31,Subscriptions expense,Subscriptions,101,debit
+2026-03-31,Transportation expense,Transportation,146,debit
+2026-03-31,Utilities expense,Utilities,154,debit
+2026-04-01,Salary Credit - TechCorp Pvt Ltd,Income,93546,credit
+2026-04-01,Shopping expense,Shopping,156,debit
+2026-04-01,Entertainment expense,Entertainment,146,debit
+2026-04-01,Healthcare expense,Healthcare,100,debit
+2026-04-04,Subscriptions expense,Subscriptions,100,debit
+2026-04-04,Healthcare expense,Healthcare,100,debit
+2026-04-04,Groceries expense,Groceries,247,debit
+2026-04-05,Transportation expense,Transportation,149,debit
+2026-04-05,Transportation expense,Transportation,129,debit
+2026-04-06,Groceries expense,Groceries,320,debit
+2026-04-06,Entertainment expense,Entertainment,100,debit
+2026-04-10,Transportation expense,Transportation,216,debit
+2026-04-10,Subscriptions expense,Subscriptions,100,debit
+2026-04-11,Transportation expense,Transportation,206,debit
+2026-04-13,Groceries expense,Groceries,327,debit
+2026-04-16,Transportation expense,Transportation,188,debit
+2026-04-16,Groceries expense,Groceries,396,debit
+2026-04-18,Entertainment expense,Entertainment,100,debit
+2026-04-18,Groceries expense,Groceries,304,debit
+2026-04-19,Subscriptions expense,Subscriptions,100,debit
+2026-04-19,Transportation expense,Transportation,201,debit
+2026-04-19,Utilities expense,Utilities,161,debit
+2026-04-21,Healthcare expense,Healthcare,100,debit
+2026-04-21,Transportation expense,Transportation,203,debit
+2026-04-21,Subscriptions expense,Subscriptions,100,debit
+2026-04-22,Dining Out expense,Dining Out,116,debit
+2026-04-23,Healthcare expense,Healthcare,140,debit
+2026-04-23,Transportation expense,Transportation,173,debit
+2026-04-24,Healthcare expense,Healthcare,100,debit
+2026-04-24,Shopping expense,Shopping,238,debit
+2026-04-25,Transportation expense,Transportation,192,debit
+2026-04-26,Groceries expense,Groceries,339,debit
+2026-04-29,Groceries expense,Groceries,249,debit
+2026-04-29,Shopping expense,Shopping,200,debit
+2026-04-29,Entertainment expense,Entertainment,155,debit
+2026-05-01,Salary Credit - TechCorp Pvt Ltd,Income,94126,credit
+2026-05-01,Shopping expense,Shopping,241,debit
+2026-05-01,Shopping expense,Shopping,344,debit
+2026-05-01,Healthcare expense,Healthcare,126,debit
+2026-05-02,Groceries expense,Groceries,295,debit
+2026-05-03,Shopping expense,Shopping,126,debit
+2026-05-03,Entertainment expense,Entertainment,100,debit
+2026-05-03,Groceries expense,Groceries,290,debit
+2026-05-04,Transportation expense,Transportation,200,debit
+2026-05-06,Transportation expense,Transportation,190,debit
+2026-05-09,Transportation expense,Transportation,200,debit
+2026-05-10,Subscriptions expense,Subscriptions,100,debit
+2026-05-11,Healthcare expense,Healthcare,100,debit
+2026-05-12,Dining Out expense,Dining Out,266,debit
+2026-05-15,Shopping expense,Shopping,448,debit
+2026-05-15,Dining Out expense,Dining Out,338,debit
+2026-05-15,Utilities expense,Utilities,143,debit
+2026-05-17,Healthcare expense,Healthcare,100,debit
+2026-05-18,Transportation expense,Transportation,181,debit
+2026-05-21,Groceries expense,Groceries,352,debit
+2026-05-22,Healthcare expense,Healthcare,100,debit
+2026-05-22,Subscriptions expense,Subscriptions,100,debit
+2026-05-22,Groceries expense,Groceries,275,debit
+2026-05-23,Subscriptions expense,Subscriptions,100,debit
+2026-05-25,Groceries expense,Groceries,345,debit
+2026-05-26,Transportation expense,Transportation,209,debit
+2026-05-26,Dining Out expense,Dining Out,210,debit
+2026-05-29,Shopping expense,Shopping,360,debit
+2026-05-29,Healthcare expense,Healthcare,100,debit
+2026-05-29,Healthcare expense,Healthcare,106,debit
+2026-05-30,Transportation expense,Transportation,190,debit
+2026-05-30,Shopping expense,Shopping,488,debit
+2026-06-01,Dining Out expense,Dining Out,135,debit
+2026-06-01,Salary Credit - TechCorp Pvt Ltd,Income,93956,credit
+2026-06-01,Shopping expense,Shopping,345,debit

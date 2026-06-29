@@ -1,0 +1,15 @@
+{
+  "name": "XYZ",
+  "age": 29,
+  "monthly_income": 95000,
+  "city": "Pune",
+  "employment": "Software Engineer",
+  "tax_bracket": "30%",
+  "financial_goal": "Buy an apartment in 3 years",
+  "risk_appetite": "Moderate",
+  "existing_investments": {
+    "PPF": 150000,
+    "FD": 200000,
+    "Mutual_Funds": 85000
+  }
+}
